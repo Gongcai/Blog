@@ -1,0 +1,22 @@
+baseURL = 'http://114.116.255.70/blog/'
+languageCode = 'zh-CN'
+title = "洛洛的小窝"
+theme = "PaperMod"
+
+[params]
+ShowReadingTime = true
+ShowShareButtons = false
+ShowPostNavLinks = true
+ShowBreadCrumbs = true
+ShowCodeCopyButtons = true
+ShowToc = true
+
+[[menu.main]]
+name = "归档"
+url = "/blog/archives/"
+weight = 10
+
+[[menu.main]]
+name = "标签"
+url = "/blog/tags/"
+weight = 20
